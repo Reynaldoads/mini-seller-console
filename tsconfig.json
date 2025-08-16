@@ -1,0 +1,44 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
+    },
+    {
+      "path": "./tsconfig.node.json"
+    }
+  ],
+  "compilerOptions": {
+    "types": [
+      "node",
+      "vitest"
+    ],
+    "moduleResolution": "bundler",
+    "module": "esnext",
+    "target": "esnext",
+    "baseUrl": ".",
+    "paths": {
+      "@app/*": [
+        "src/app/*"
+      ],
+      "@components": [
+        "src/components"
+      ],
+      "@hooks/*": [
+        "src/hooks/*"
+      ],
+      "@utils": [
+        "src/utils"
+      ],
+      "@types": [
+        "src/types.ts"
+      ],
+      "@data/*": [
+        "src/data/*"
+      ],
+      "@styles/*": [
+        "src/*.css"
+      ]
+    }
+  }
+}

@@ -1,0 +1,434 @@
+[
+    {
+        "id": "3fd5d2c2-2146-4e16-bb59-7d8c2b30d389",
+        "name": "Pedro Souza",
+        "company": "Cloudify",
+        "email": "pedro.souza@test.net",
+        "source": "Event",
+        "score": 12,
+        "status": "new"
+    },
+    {
+        "id": "9f51426e-4725-43b5-9124-77b6c7ec36d9",
+        "name": "Ana Rodrigues",
+        "company": "SoftHouse",
+        "email": "ana.rodrigues@company.org",
+        "source": "Referral",
+        "score": 78,
+        "status": "qualified"
+    },
+    {
+        "id": "f3878941-2b89-4c2a-b1f1-9c2f60e4a55f",
+        "name": "Lucas Costa",
+        "company": "TechCorp",
+        "email": "lucas.costa@mail.com",
+        "source": "Email",
+        "score": 43,
+        "status": "contacted"
+    },
+    {
+        "id": "0fcefe74-ff4c-42eb-bc34-6d64a8cf0c4c",
+        "name": "Mariana Almeida",
+        "company": "FutureWorks",
+        "email": "mariana.almeida@example.com",
+        "source": "Web",
+        "score": 88,
+        "status": "new"
+    },
+    {
+        "id": "3f35a60c-61a1-4a0f-9614-9351956e5aa7",
+        "name": "João Ferreira",
+        "company": "EduSmart",
+        "email": "joão.ferreira@test.net",
+        "source": "Cold Call",
+        "score": 65,
+        "status": "contacted"
+    },
+    {
+        "id": "29e56a9f-0b4e-4567-b681-88a1de7ef7b5",
+        "name": "Fernanda Oliveira",
+        "company": "HealthPlus",
+        "email": "fernanda.oliveira@mail.com",
+        "source": "Email",
+        "score": 39,
+        "status": "unqualified"
+    },
+    {
+        "id": "ec92c262-ff18-4969-a776-097b940b87c0",
+        "name": "Carlos Nascimento",
+        "company": "EcoBuild",
+        "email": "carlos.nascimento@company.org",
+        "source": "Event",
+        "score": 92,
+        "status": "qualified"
+    },
+    {
+        "id": "2a26c9fd-8b63-4a11-905a-0e3d3a4a0577",
+        "name": "Beatriz Santos",
+        "company": "SoftHouse",
+        "email": "beatriz.santos@mail.com",
+        "source": "Web",
+        "score": 27,
+        "status": "contacted"
+    },
+    {
+        "id": "6d6f63e0-d2dd-4826-9951-b94f86fc46f6",
+        "name": "Camila Almeida",
+        "company": "Inova Ltda",
+        "email": "camila.almeida@mail.com",
+        "source": "Referral",
+        "score": 80,
+        "status": "qualified"
+    },
+    {
+        "id": "f3f812f0-1b15-4b4d-8e6a-926243a86f92",
+        "name": "Gustavo Oliveira",
+        "company": "TechCorp",
+        "email": "gustavo.oliveira@example.com",
+        "source": "Cold Call",
+        "score": 57,
+        "status": "new"
+    },
+    {
+        "id": "bd2eec9f-1a3a-4a83-bf61-405fa2c03d2c",
+        "name": "Ana Silva",
+        "company": "Cloudify",
+        "email": "ana.silva@mail.com",
+        "source": "Email",
+        "score": 23,
+        "status": "unqualified"
+    },
+    {
+        "id": "aeb23d43-229f-4b26-a253-6f19a7b2a8b0",
+        "name": "Carlos Pereira",
+        "company": "FutureWorks",
+        "email": "carlos.pereira@test.net",
+        "source": "Web",
+        "score": 91,
+        "status": "qualified"
+    },
+    {
+        "id": "5f3b4d0f-c2c6-4749-8087-bc21c203b792",
+        "name": "Fernanda Souza",
+        "company": "HealthPlus",
+        "email": "fernanda.souza@company.org",
+        "source": "Event",
+        "score": 48,
+        "status": "contacted"
+    },
+    {
+        "id": "37ab2c84-f111-4db7-9f8c-c42aeb505617",
+        "name": "Pedro Rodrigues",
+        "company": "AgroTech",
+        "email": "pedro.rodrigues@mail.com",
+        "source": "Referral",
+        "score": 62,
+        "status": "new"
+    },
+    {
+        "id": "4727f0f5-6e44-4723-94d9-abe2dfd5aa72",
+        "name": "Mariana Nascimento",
+        "company": "Cloudify",
+        "email": "mariana.nascimento@mail.com",
+        "source": "Email",
+        "score": 36,
+        "status": "unqualified"
+    },
+    {
+        "id": "6e8f1b1e-5a48-465a-8b21-620a5cba2abf",
+        "name": "João Oliveira",
+        "company": "Inova Ltda",
+        "email": "joão.oliveira@company.org",
+        "source": "Cold Call",
+        "score": 84,
+        "status": "qualified"
+    },
+    {
+        "id": "a3fc9d59-5c54-4d95-8a1d-4015cb6c68df",
+        "name": "Beatriz Costa",
+        "company": "EduSmart",
+        "email": "beatriz.costa@test.net",
+        "source": "Web",
+        "score": 54,
+        "status": "contacted"
+    },
+    {
+        "id": "73828946-fb7e-47e1-9d5b-6b88d2481d10",
+        "name": "Lucas Almeida",
+        "company": "FutureWorks",
+        "email": "lucas.almeida@example.com",
+        "source": "Event",
+        "score": 47,
+        "status": "new"
+    },
+    {
+        "id": "94ac4451-bff9-4c2c-bbe6-56964013bb07",
+        "name": "Fernanda Santos",
+        "company": "SoftHouse",
+        "email": "fernanda.santos@mail.com",
+        "source": "Referral",
+        "score": 63,
+        "status": "qualified"
+    },
+    {
+        "id": "d216024b-75e8-45b4-9f5b-7050f8889b47",
+        "name": "Carlos Silva",
+        "company": "AgroTech",
+        "email": "carlos.silva@test.net",
+        "source": "Email",
+        "score": 74,
+        "status": "contacted"
+    },
+    {
+        "id": "bb4cf79c-0c2e-40b0-9b5b-20e21d730c10",
+        "name": "Camila Rodrigues",
+        "company": "EcoBuild",
+        "email": "camila.rodrigues@company.org",
+        "source": "Web",
+        "score": 51,
+        "status": "unqualified"
+    },
+    {
+        "id": "c5cfd027-2d1b-4480-bf7d-dc57259a02f0",
+        "name": "Gustavo Pereira",
+        "company": "Cloudify",
+        "email": "gustavo.pereira@mail.com",
+        "source": "Cold Call",
+        "score": 89,
+        "status": "qualified"
+    },
+    {
+        "id": "ad541af4-9346-474d-a21f-43eece0dfb18",
+        "name": "Mariana Silva",
+        "company": "HealthPlus",
+        "email": "mariana.silva@example.com",
+        "source": "Referral",
+        "score": 30,
+        "status": "contacted"
+    },
+    {
+        "id": "b6e3cb0f-c3f5-471d-8d07-78987006c5f5",
+        "name": "Pedro Almeida",
+        "company": "TechCorp",
+        "email": "pedro.almeida@company.org",
+        "source": "Email",
+        "score": 59,
+        "status": "new"
+    },
+    {
+        "id": "4f62f6cb-5a60-401d-8e7c-5d2e8bde47f8",
+        "name": "Lucas Ferreira",
+        "company": "FutureWorks",
+        "email": "lucas.ferreira@example.com",
+        "source": "Referral",
+        "score": 44,
+        "status": "new"
+    },
+    {
+        "id": "c8c0c22d-1bb5-4ed0-8c52-d4e54d3e3519",
+        "name": "Ana Souza",
+        "company": "HealthPlus",
+        "email": "ana.souza@mail.com",
+        "source": "Web",
+        "score": 66,
+        "status": "qualified"
+    },
+    {
+        "id": "becc77e9-89bb-4c22-9222-f9aa715c0c61",
+        "name": "Gustavo Santos",
+        "company": "SoftHouse",
+        "email": "gustavo.santos@test.net",
+        "source": "Event",
+        "score": 35,
+        "status": "unqualified"
+    },
+    {
+        "id": "f4d9a86d-703f-4922-9a0b-c93de2e23f0c",
+        "name": "Fernanda Oliveira",
+        "company": "Inova Ltda",
+        "email": "fernanda.oliveira@example.com",
+        "source": "Cold Call",
+        "score": 72,
+        "status": "contacted"
+    },
+    {
+        "id": "26a0a170-1c90-4b37-90ad-d6c2c8a68a2b",
+        "name": "João Pereira",
+        "company": "AgroTech",
+        "email": "joão.pereira@company.org",
+        "source": "Email",
+        "score": 58,
+        "status": "new"
+    },
+    {
+        "id": "8f4473a2-58c6-4821-9ef1-1799c2b0f760",
+        "name": "Mariana Rodrigues",
+        "company": "EcoBuild",
+        "email": "mariana.rodrigues@mail.com",
+        "source": "Referral",
+        "score": 81,
+        "status": "qualified"
+    },
+    {
+        "id": "4bb61ad3-861f-4ad7-bf46-3d5fce94b9ef",
+        "name": "Camila Santos",
+        "company": "Cloudify",
+        "email": "camila.santos@test.net",
+        "source": "Event",
+        "score": 46,
+        "status": "contacted"
+    },
+    {
+        "id": "3a12f79f-5b72-48c7-baaa-6f2c82691d4c",
+        "name": "Pedro Almeida",
+        "company": "TechCorp",
+        "email": "pedro.almeida@example.com",
+        "source": "Web",
+        "score": 64,
+        "status": "qualified"
+    },
+    {
+        "id": "e82b04d7-ff0f-4e6c-bae9-0f3e9b4e3a73",
+        "name": "Carlos Costa",
+        "company": "FutureWorks",
+        "email": "carlos.costa@mail.com",
+        "source": "Cold Call",
+        "score": 39,
+        "status": "unqualified"
+    },
+    {
+        "id": "33c3791c-0670-41cb-9551-99eaa29b75b8",
+        "name": "Beatriz Nascimento",
+        "company": "EduSmart",
+        "email": "beatriz.nascimento@company.org",
+        "source": "Referral",
+        "score": 93,
+        "status": "qualified"
+    },
+    {
+        "id": "c48e2e94-d5cf-41c9-9671-4cc7eec2c846",
+        "name": "Lucas Silva",
+        "company": "HealthPlus",
+        "email": "lucas.silva@example.com",
+        "source": "Email",
+        "score": 28,
+        "status": "new"
+    },
+    {
+        "id": "152ff0d4-bc26-44eb-81d3-493db8308f4b",
+        "name": "Ana Oliveira",
+        "company": "EcoBuild",
+        "email": "ana.oliveira@mail.com",
+        "source": "Web",
+        "score": 55,
+        "status": "contacted"
+    },
+    {
+        "id": "3c969db0-f9a4-4f40-bf9f-b46a6f06ec6f",
+        "name": "Pedro Santos",
+        "company": "Cloudify",
+        "email": "pedro.santos@test.net",
+        "source": "Cold Call",
+        "score": 70,
+        "status": "qualified"
+    },
+    {
+        "id": "177c06b9-84fc-405f-9c11-bc6c3d72d5c0",
+        "name": "Camila Almeida",
+        "company": "SoftHouse",
+        "email": "camila.almeida@example.com",
+        "source": "Referral",
+        "score": 63,
+        "status": "new"
+    },
+    {
+        "id": "e5cb0dbd-2b0a-4bbd-9d15-22357a38d6d4",
+        "name": "Fernanda Ferreira",
+        "company": "Inova Ltda",
+        "email": "fernanda.ferreira@mail.com",
+        "source": "Event",
+        "score": 82,
+        "status": "qualified"
+    },
+    {
+        "id": "f6f37e58-bf34-44a5-9b4d-871fdb64836c",
+        "name": "João Nascimento",
+        "company": "TechCorp",
+        "email": "joão.nascimento@company.org",
+        "source": "Web",
+        "score": 21,
+        "status": "unqualified"
+    },
+    {
+        "id": "789d4a54-b63d-4495-8b25-dcc9b74263af",
+        "name": "Mariana Santos",
+        "company": "FutureWorks",
+        "email": "mariana.santos@example.com",
+        "source": "Email",
+        "score": 49,
+        "status": "contacted"
+    },
+    {
+        "id": "ae6a7b0c-3537-4f7a-ae8b-f84e08e0cb42",
+        "name": "Carlos Rodrigues",
+        "company": "AgroTech",
+        "email": "carlos.rodrigues@mail.com",
+        "source": "Cold Call",
+        "score": 87,
+        "status": "qualified"
+    },
+    {
+        "id": "eb6b072d-4c47-4d0c-8a6d-cc0c308c08d1",
+        "name": "Beatriz Oliveira",
+        "company": "HealthPlus",
+        "email": "beatriz.oliveira@example.com",
+        "source": "Referral",
+        "score": 53,
+        "status": "new"
+    },
+    {
+        "id": "d2cb0e2b-21a6-4d09-a50a-134e7c2fced0",
+        "name": "Lucas Rodrigues",
+        "company": "EcoBuild",
+        "email": "lucas.rodrigues@mail.com",
+        "source": "Event",
+        "score": 61,
+        "status": "contacted"
+    },
+    {
+        "id": "437e0df6-726a-476d-a218-b49ad7d21668",
+        "name": "Ana Almeida",
+        "company": "Cloudify",
+        "email": "ana.almeida@example.com",
+        "source": "Web",
+        "score": 41,
+        "status": "unqualified"
+    },
+    {
+        "id": "d76fbb65-88ec-4eb7-9b69-92acfd42b2fb",
+        "name": "Gustavo Silva",
+        "company": "Inova Ltda",
+        "email": "gustavo.silva@test.net",
+        "source": "Email",
+        "score": 85,
+        "status": "qualified"
+    },
+    {
+        "id": "9a9bc8c5-56df-4f9c-9b79-99843d5481a1",
+        "name": "Camila Costa",
+        "company": "SoftHouse",
+        "email": "camila.costa@mail.com",
+        "source": "Referral",
+        "score": 37,
+        "status": "new"
+    },
+    {
+        "id": "09a021cf-94d8-4bc2-a3da-f21b70d6a2d2",
+        "name": "Pedro Oliveira",
+        "company": "AgroTech",
+        "email": "pedro.oliveira@example.com",
+        "source": "Cold Call",
+        "score": 90,
+        "status": "qualified"
+    }
+]
